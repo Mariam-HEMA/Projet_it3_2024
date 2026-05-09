@@ -1,0 +1,51 @@
+c:\users\hp\documents\visual studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\bin\Debug\Projet_it3_2024.exe.config
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\bin\Debug\Projet_it3_2024.exe
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\bin\Debug\Projet_it3_2024.pdb
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csprojResolveAssemblyReference.cache
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Form1.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Properties.Resources.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csproj.GenerateResource.Cache
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.exe
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.pdb
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Sortie.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Menu.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Recherche.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Reporting.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\RdlCompile.cache
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\RdlCompile.compiled
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Authentifier.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Menu2.resources
+C:\Users\HP\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Rporting2.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\bin\Debug\Projet_it3_2024.exe.config
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.exe
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\bin\Debug\Projet_it3_2024.exe
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\bin\Debug\Projet_it3_2024.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csprojResolveAssemblyReference.cache
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Authentifier.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Form1.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Menu.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Menu2.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Properties.Resources.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Recherche.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Reporting.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Rporting2.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Sortie.resources
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csproj.GenerateResource.Cache
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\RdlCompile.cache
+C:\Users\LENOVO\Documents\Visual Studio 2013\Projects\Projet_it3_2024\Projet_it3_2024\obj\Debug\RdlCompile.compiled
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csproj.AssemblyReference.cache
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.exe.config
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Authentifier.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Form1.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Menu.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Menu2.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Properties.Resources.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Recherche.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Reporting.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Rporting2.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.Sortie.resources
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csproj.GenerateResource.cache
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.csproj.CoreCompileInputs.cache
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.exe
+C:\Users\Sakinatou HEMA\Desktop\Projets Plateforme DotNet\Projet_it3_2024\Projet_it3_2024\obj\Debug\Projet_it3_2024.pdb
